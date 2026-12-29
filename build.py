@@ -134,7 +134,7 @@ __CARDS__
   <p>Мы получаем комиссию за оформление по нашим ссылкам, это не меняет для вас условия банка.</p>
 </footer>
 
-<button class="to-top" type="button" aria-label="Наверх" title="Наверх"><span aria-hidden="true">↑</span></button>
+<button class="to-top" type="button" aria-label="Наверх" title="Наверх"><svg class="to-top-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 19V5M12 5l-6 6M12 5l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <script src="app.js"></script>
 </body>

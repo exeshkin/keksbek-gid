@@ -281,6 +281,7 @@ footer p { margin: 0 0 8px; }
   transform: translateY(8px);
   transition: opacity 0.2s, transform 0.2s, visibility 0.2s, background 0.15s;
 }
+.to-top svg { display: block; width: 20px; height: 20px; }
 .to-top.visible { opacity: 1; visibility: visible; transform: none; }
 .to-top:hover { background: var(--accent-ink); }
 .to-top:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
