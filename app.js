@@ -14,6 +14,14 @@
     });
   });
 
+  // авто-фильтр по ?tag=вклады / кешбэк ... (для рекламных групп)
+  var qs0 = new URLSearchParams(location.search);
+  var tag0 = qs0.get('tag');
+  if (tag0) {
+    var target0 = Array.prototype.find.call(chips, function (c) { return c.getAttribute('data-filter') === tag0; });
+    if (target0) { target0.click(); }
+  }
+
   // канал трафика: подставляем sub4 (seo / direct / ...) из адреса страницы
   var params = new URLSearchParams(location.search);
   var src = params.get('src') || 'seo';

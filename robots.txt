@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karty.alsnet.ru/sitemap.xml

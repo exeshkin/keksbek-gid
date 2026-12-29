@@ -14,7 +14,7 @@ def card_html(c):
     bullets = "".join("<li>%s</li>" % html.escape(b) for b in c["bullets"])
     tags = " ".join('data-tag="%s"' % t for t in c["tags"])
     initial = html.escape(c["bank"][:1])
-    return f'''<article class="card" data-id="{c["id"]}" {tags}>
+    return f'''<article class="card" id="card-{c["id"]}" data-id="{c["id"]}" {tags}>
   <div class="card-top"><span class="logo">{initial}</span><span class="bank">{html.escape(c["bank"])}</span></div>
   <h3>{html.escape(c["name"])}</h3>
   <ul>{bullets}</ul>
@@ -62,6 +62,7 @@ __CARDS__
     <div><h4>3. Учитывайте «условие бонуса»</h4><p>У каждой карты в блоке «Что сделать» написано, какая покупка нужна банку. Это не наша прихоть — от этой операции зависит, засчитают ли предложение вообще.</p></div>
     <div><h4>4. Не открывайте всё сразу</h4><p>Банки смотрят, сколько продуктов у вас уже есть. Одна карта, которой вы реально пользуетесь, полезнее пяти оформленных «на всякий случай».</p></div>
   </div>
+  <p class="more">Подробнее в статьях: <a href="guides/debetovye-karty-kak-vybrat.html">как выбрать дебетовую карту</a> и <a href="guides/vklady-nakopitelnye-scheta-chto-vybrat.html">вклады или накопительный счёт</a>.</p>
 </section>
 
 <section id="faq" class="faq">
