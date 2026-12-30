@@ -27,6 +27,18 @@ TAGS = [
     ("вклады", "Вклады"),
 ]
 
+def slugify(text: str) -> str:
+    table = {
+        "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e", "ж": "zh", "з": "z",
+        "и": "i", "й": "y", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r",
+        "с": "s", "т": "t", "у": "u", "ф": "f", "х": "h", "ц": "c", "ч": "ch", "ш": "sh", "щ": "sch",
+        "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya",
+    }
+    out = "".join(table.get(ch, ch) for ch in text.lower())
+    out = re.sub(r"[^a-z0-9]+", "-", out).strip("-")
+    return out or "bank"
+
+
 def build_url(card_id: str) -> str:
     link = links.get(card_id, "")
     if link:
@@ -42,7 +54,7 @@ def card_html(c: dict) -> str:
     caveat = c.get("caveat")
 
     benefits_li = "".join(f"<li>{html.escape(b)}</li>" for b in benefits)
-    tags_attr = f'data-tag="{html.escape(" ".join(c["tags"]))}"'
+    tags_attr = f'data-tag="{html.escape(" ".join(c["tags"]))}" data-bank="{slugify(c["bank"])}"'
     initial = html.escape(c["bank"][:1])
 
     caveat_html = ""
@@ -64,6 +76,13 @@ def card_html(c: dict) -> str:
     )
 
 cards_html = "\n".join(card_html(c) for c in cards["cards"])
+
+from collections import Counter
+_bank_counts = Counter(c["bank"] for c in cards["cards"])
+_bank_names = sorted(_bank_counts, key=lambda b: (-_bank_counts[b], b))
+banks_html = '<option value="all">Все банки</option>' + "".join(
+    '<option value="%s">%s</option>' % (slugify(b), html.escape(b)) for b in _bank_names
+)
 filters_html = "".join(
     '<button class="chip%s" role="tab" aria-selected="%s" data-filter="%s">%s</button>'
     % (" active" if k == "all" else "", "true" if k == "all" else "false", k, t)
@@ -103,7 +122,14 @@ page = f'''<!DOCTYPE html>
 </section>
 
 <section id="cards">
-  <div class="chips" role="tablist" aria-label="Категории предложений">__FILTERS__</div>
+  <div class="filterbar">
+    <div class="chips" role="tablist" aria-label="Категории предложений">__FILTERS__</div>
+    <div class="bankwrap">
+      <label class="sr-only" for="bankFilter">Банк</label>
+      <select id="bankFilter" aria-label="Банк">__BANKS__</select>
+    </div>
+  </div>
+  <p class="results" id="results" aria-live="polite">Показано: __COUNT__ из __COUNT__</p>
   <div class="grid" id="grid">
 __CARDS__
   </div>
@@ -145,6 +171,7 @@ page = (
     page.replace("__CARDS__", cards_html)
     .replace("__FILTERS__", filters_html)
     .replace("__COUNT__", str(len(cards["cards"])))
+    .replace("__BANKS__", banks_html)
 )
 open(existing_html_path, "w", encoding="utf-8").write(page)
 print(

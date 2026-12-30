@@ -30,9 +30,16 @@
 </section>
 
 <section id="cards">
-  <div class="chips" role="tablist" aria-label="Категории предложений"><button class="chip active" role="tab" aria-selected="true" data-filter="all">Все</button><button class="chip" role="tab" aria-selected="false" data-filter="кешбэк">Кэшбэк</button><button class="chip" role="tab" aria-selected="false" data-filter="семья">Семье</button><button class="chip" role="tab" aria-selected="false" data-filter="молодёжь">Молодым</button><button class="chip" role="tab" aria-selected="false" data-filter="путешествия">Путешествия</button><button class="chip" role="tab" aria-selected="false" data-filter="премиум">Премиум</button><button class="chip" role="tab" aria-selected="false" data-filter="вклады">Вклады</button></div>
+  <div class="filterbar">
+    <div class="chips" role="tablist" aria-label="Категории предложений"><button class="chip active" role="tab" aria-selected="true" data-filter="all">Все</button><button class="chip" role="tab" aria-selected="false" data-filter="кешбэк">Кэшбэк</button><button class="chip" role="tab" aria-selected="false" data-filter="семья">Семье</button><button class="chip" role="tab" aria-selected="false" data-filter="молодёжь">Молодым</button><button class="chip" role="tab" aria-selected="false" data-filter="путешествия">Путешествия</button><button class="chip" role="tab" aria-selected="false" data-filter="премиум">Премиум</button><button class="chip" role="tab" aria-selected="false" data-filter="вклады">Вклады</button></div>
+    <div class="bankwrap">
+      <label class="sr-only" for="bankFilter">Банк</label>
+      <select id="bankFilter" aria-label="Банк"><option value="all">Все банки</option><option value="alfa-bank">Альфа-Банк</option><option value="ak-bars-bank">Ак Барс Банк</option><option value="otp-bank">ОТП Банк</option><option value="gazprombank">Газпромбанк</option><option value="t-bank">Т-Банк</option><option value="finuslugi">Финуслуги</option><option value="ozon-bank">Ozon Банк</option><option value="vtb">ВТБ</option><option value="mkb">МКБ</option><option value="mts-bank">МТС Банк</option><option value="plati-po-vsemu-miru">Плати по всему миру</option><option value="renessans-bank">Ренессанс Банк</option><option value="rosselhozbank">Россельхозбанк</option><option value="sovkombank">Совкомбанк</option><option value="uralsib">Уралсиб</option><option value="finpodushka">Финподушка</option><option value="fora-bank">Фора-Банк</option><option value="yandeks-pey">Яндекс Пэй</option></select>
+    </div>
+  </div>
+  <p class="results" id="results" aria-live="polite">Показано: 28 из 28</p>
   <div class="grid" id="grid">
-<article class="card" id="card-2900" data-id="2900" data-tag="кешбэк">
+<article class="card" id="card-2900" data-id="2900" data-tag="кешбэк" data-bank="vtb">
   <div class="card-top"><span class="logo">В</span><span class="bank">ВТБ</span></div>
   <h3>Дебетовая карта «Магнит Пэй»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -41,7 +48,7 @@
   <div class="caveat"><b>Важно знать:</b> Оплачивается только одна активация по одному номеру телефона. Сроки и условия акций банка меняются — сверяйте в приложении перед оформлением.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2900&amp;erid=2SDnjdn1BBH&amp;sub1=keksbek-gid&amp;sub2=2900&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2900">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1114" data-id="1114" data-tag="кешбэк">
+<article class="card" id="card-1114" data-id="1114" data-tag="кешбэк" data-bank="otp-bank">
   <div class="card-top"><span class="logo">О</span><span class="bank">ОТП Банк</span></div>
   <h3>ОТП Карта МИР</h3>
   <div class="block-label">Что вы получаете</div>
@@ -50,7 +57,7 @@
   <div class="caveat"><b>Важно знать:</b> Только для новых клиентов ОТП Банка; карту должен привезти курьер.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1114&amp;erid=2SDnjeiRuUn&amp;sub1=keksbek-gid&amp;sub2=1114&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1114">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1513" data-id="1513" data-tag="кешбэк">
+<article class="card" id="card-1513" data-id="1513" data-tag="кешбэк" data-bank="ak-bars-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Ак Барс Банк</span></div>
   <h3>Ак Барс Карта МИР</h3>
   <div class="block-label">Что вы получаете</div>
@@ -59,7 +66,7 @@
   <div class="caveat"><b>Важно знать:</b> Не должно быть активности в Ак Барс Банке последние 6 месяцев; покупка не должна быть возвращена.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1513&amp;erid=2SDnjdG7KhL&amp;sub1=keksbek-gid&amp;sub2=1513&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1513">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1017" data-id="1017" data-tag="кешбэк">
+<article class="card" id="card-1017" data-id="1017" data-tag="кешбэк" data-bank="ak-bars-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Ак Барс Банк</span></div>
   <h3>Карта жителя Республики Татарстан</h3>
   <div class="block-label">Что вы получаете</div>
@@ -68,7 +75,7 @@
   <div class="caveat"><b>Важно знать:</b> Для жителей Татарстана, новых клиентов банка или без активности 6 месяцев.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1017&amp;erid=2SDnjcX9hQv&amp;sub1=keksbek-gid&amp;sub2=1017&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1017">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2892" data-id="2892" data-tag="кешбэк">
+<article class="card" id="card-2892" data-id="2892" data-tag="кешбэк" data-bank="renessans-bank">
   <div class="card-top"><span class="logo">Р</span><span class="bank">Ренессанс Банк</span></div>
   <h3>Дебетовая карта МИР «Главная»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -77,7 +84,7 @@
   <div class="caveat"><b>Важно знать:</b> Не должно быть действующей дебетовой карты Ренессанс Банка.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2892&amp;erid=2SDnjc5pqbZ&amp;sub1=keksbek-gid&amp;sub2=2892&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2892">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1443" data-id="1443" data-tag="кешбэк">
+<article class="card" id="card-1443" data-id="1443" data-tag="кешбэк" data-bank="sovkombank">
   <div class="card-top"><span class="logo">С</span><span class="bank">Совкомбанк</span></div>
   <h3>Дебетовая карта с кешбэком на категории</h3>
   <div class="block-label">Что вы получаете</div>
@@ -86,7 +93,7 @@
   <div class="caveat"><b>Важно знать:</b> Только для новых клиентов банка.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1443&amp;erid=2SDnjecqKHA&amp;sub1=keksbek-gid&amp;sub2=1443&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1443">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-3012" data-id="3012" data-tag="кешбэк">
+<article class="card" id="card-3012" data-id="3012" data-tag="кешбэк" data-bank="uralsib">
   <div class="card-top"><span class="logo">У</span><span class="bank">Уралсиб</span></div>
   <h3>Дебетовая карта «Прибыль с плюсом» МИР</h3>
   <div class="block-label">Что вы получаете</div>
@@ -95,7 +102,7 @@
   <div class="caveat"><b>Важно знать:</b> Для новых клиентов или тех, у кого не было продуктов Уралсиба последние 6 месяцев.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=3012&amp;erid=2SDnjd6wEgc&amp;sub1=keksbek-gid&amp;sub2=3012&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="3012">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2622" data-id="2622" data-tag="кешбэк">
+<article class="card" id="card-2622" data-id="2622" data-tag="кешбэк" data-bank="ozon-bank">
   <div class="card-top"><span class="logo">O</span><span class="bank">Ozon Банк</span></div>
   <h3>Дебетовая карта МИР</h3>
   <div class="block-label">Что вы получаете</div>
@@ -104,7 +111,7 @@
   <div class="caveat"><b>Важно знать:</b> Оплата мобильной связи транзакцией не считается.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2622&amp;erid=2SDnjezs4Pe&amp;sub1=keksbek-gid&amp;sub2=2622&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2622">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2330" data-id="2330" data-tag="кешбэк путешествия">
+<article class="card" id="card-2330" data-id="2330" data-tag="кешбэк путешествия" data-bank="rosselhozbank">
   <div class="card-top"><span class="logo">Р</span><span class="bank">Россельхозбанк</span></div>
   <h3>Дебетовая карта UnionPay</h3>
   <div class="block-label">Что вы получаете</div>
@@ -113,7 +120,7 @@
   <div class="caveat"><b>Важно знать:</b> Без продуктов Россельхозбанка последние 2 года.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2330&amp;erid=2SDnjdnvWLL&amp;sub1=keksbek-gid&amp;sub2=2330&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2330">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1509" data-id="1509" data-tag="семья">
+<article class="card" id="card-1509" data-id="1509" data-tag="семья" data-bank="alfa-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Альфа-Банк</span></div>
   <h3>Детская Альфа-Карта</h3>
   <div class="block-label">Что вы получаете</div>
@@ -121,7 +128,7 @@
   <div class="cond"><b>Что нужно сделать:</b> Оформить карту ребёнку и совершить покупку в течение 30 дней (без переводов и снятия).</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1509&amp;erid=2SDnjetjmTR&amp;sub1=keksbek-gid&amp;sub2=1509&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1509">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2273" data-id="2273" data-tag="семья">
+<article class="card" id="card-2273" data-id="2273" data-tag="семья" data-bank="alfa-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Альфа-Банк</span></div>
   <h3>Семейный счёт</h3>
   <div class="block-label">Что вы получаете</div>
@@ -130,7 +137,7 @@
   <div class="caveat"><b>Важно знать:</b> Пополнение счёта и переводы не считаются.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2273&amp;erid=2SDnjepJnux&amp;sub1=keksbek-gid&amp;sub2=2273&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2273">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1352" data-id="1352" data-tag="молодёжь">
+<article class="card" id="card-1352" data-id="1352" data-tag="молодёжь" data-bank="alfa-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Альфа-Банк</span></div>
   <h3>Альфа-Карта МИР для молодёжи</h3>
   <div class="block-label">Что вы получаете</div>
@@ -139,7 +146,7 @@
   <div class="caveat"><b>Важно знать:</b> Снятие наличных и переводы не считаются.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1352&amp;erid=2SDnjcyvkUv&amp;sub1=keksbek-gid&amp;sub2=1352&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1352">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2002" data-id="2002" data-tag="молодёжь">
+<article class="card" id="card-2002" data-id="2002" data-tag="молодёжь" data-bank="alfa-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Альфа-Банк</span></div>
   <h3>Дебетовая карта для нерезидентов</h3>
   <div class="block-label">Что вы получаете</div>
@@ -148,7 +155,7 @@
   <div class="caveat"><b>Важно знать:</b> Нужна именно пластиковая карта с покупкой; цифровая без транзакции не считается.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2002&amp;erid=2SDnjcHxYKd&amp;sub1=keksbek-gid&amp;sub2=2002&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2002">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1969" data-id="1969" data-tag="премиум">
+<article class="card" id="card-1969" data-id="1969" data-tag="премиум" data-bank="otp-bank">
   <div class="card-top"><span class="logo">О</span><span class="bank">ОТП Банк</span></div>
   <h3>ОТП Premium</h3>
   <div class="block-label">Что вы получаете</div>
@@ -157,7 +164,7 @@
   <div class="caveat"><b>Важно знать:</b> Только доставка курьером; карты из офиса не учитываются.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1969&amp;erid=2SDnjcSVLt2&amp;sub1=keksbek-gid&amp;sub2=1969&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1969">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-3072" data-id="3072" data-tag="путешествия">
+<article class="card" id="card-3072" data-id="3072" data-tag="путешествия" data-bank="otp-bank">
   <div class="card-top"><span class="logo">О</span><span class="bank">ОТП Банк</span></div>
   <h3>Дебетовая карта UnionPay</h3>
   <div class="block-label">Что вы получаете</div>
@@ -166,7 +173,7 @@
   <div class="caveat"><b>Важно знать:</b> Только для новых клиентов банка.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=3072&amp;erid=2SDnjeTijXr&amp;sub1=keksbek-gid&amp;sub2=3072&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="3072">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2234" data-id="2234" data-tag="путешествия">
+<article class="card" id="card-2234" data-id="2234" data-tag="путешествия" data-bank="plati-po-vsemu-miru">
   <div class="card-top"><span class="logo">П</span><span class="bank">Плати по всему миру</span></div>
   <h3>Виртуальная карта в USD</h3>
   <div class="block-label">Что вы получаете</div>
@@ -175,7 +182,7 @@
   <div class="caveat"><b>Важно знать:</b> Есть три варианта (для подписок, путешествий и премиальный) — условия зависят от тарифа.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2234&amp;erid=2SDnjcj1YF4&amp;sub1=keksbek-gid&amp;sub2=2234&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2234">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2570" data-id="2570" data-tag="путешествия">
+<article class="card" id="card-2570" data-id="2570" data-tag="путешествия" data-bank="t-bank">
   <div class="card-top"><span class="logo">Т</span><span class="bank">Т-Банк</span></div>
   <h3>Дебетовая карта S7 МИР (промо)</h3>
   <div class="block-label">Что вы получаете</div>
@@ -184,7 +191,7 @@
   <div class="caveat"><b>Важно знать:</b> Новый клиент Т-Банка (или закрывший карту более 365 дней назад); оформление после встречи с представителем.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2570&amp;erid=2SDnjdpUbtG&amp;sub1=keksbek-gid&amp;sub2=2570&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2570">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1409" data-id="1409" data-tag="путешествия">
+<article class="card" id="card-1409" data-id="1409" data-tag="путешествия" data-bank="t-bank">
   <div class="card-top"><span class="logo">Т</span><span class="bank">Т-Банк</span></div>
   <h3>Дебетовая карта S7</h3>
   <div class="block-label">Что вы получаете</div>
@@ -193,7 +200,7 @@
   <div class="caveat"><b>Важно знать:</b> Только для новых клиентов Т-Банка или тех, кто закрыл карту более 365 дней назад.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1409&amp;erid=2SDnjc34xuG&amp;sub1=keksbek-gid&amp;sub2=1409&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1409">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1182" data-id="1182" data-tag="кешбэк">
+<article class="card" id="card-1182" data-id="1182" data-tag="кешбэк" data-bank="fora-bank">
   <div class="card-top"><span class="logo">Ф</span><span class="bank">Фора-Банк</span></div>
   <h3>Дебетовая карта «Всё включено»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -201,7 +208,7 @@
   <div class="cond"><b>Что нужно сделать:</b> Получить карту и совершить покупку от 500 ₽.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1182&amp;erid=2SDnjeLQiFt&amp;sub1=keksbek-gid&amp;sub2=1182&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1182">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2145" data-id="2145" data-tag="кешбэк">
+<article class="card" id="card-2145" data-id="2145" data-tag="кешбэк" data-bank="mts-bank">
   <div class="card-top"><span class="logo">М</span><span class="bank">МТС Банк</span></div>
   <h3>Дебетовая карта «Скидка везде»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -210,7 +217,7 @@
   <div class="caveat"><b>Важно знать:</b> Не должно быть других продуктов МТС Банка за последние 90 дней.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2145&amp;erid=2SDnjd37HUR&amp;sub1=keksbek-gid&amp;sub2=2145&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2145">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1408" data-id="1408" data-tag="кешбэк">
+<article class="card" id="card-1408" data-id="1408" data-tag="кешбэк" data-bank="ak-bars-bank">
   <div class="card-top"><span class="logo">А</span><span class="bank">Ак Барс Банк</span></div>
   <h3>Исламская карта</h3>
   <div class="block-label">Что вы получаете</div>
@@ -219,7 +226,7 @@
   <div class="caveat"><b>Важно знать:</b> Только новые клиенты банка.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1408&amp;erid=2SDnjd1ZYAf&amp;sub1=keksbek-gid&amp;sub2=1408&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1408">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2685" data-id="2685" data-tag="вклады">
+<article class="card" id="card-2685" data-id="2685" data-tag="вклады" data-bank="yandeks-pey">
   <div class="card-top"><span class="logo">Я</span><span class="bank">Яндекс Пэй</span></div>
   <h3>Вклады и накопительный счёт «Сейв»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -228,7 +235,7 @@
   <div class="caveat"><b>Важно знать:</b> Для новых пользователей.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2685&amp;erid=2SDnjck9Tog&amp;sub1=keksbek-gid&amp;sub2=2685&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2685">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2932" data-id="2932" data-tag="вклады">
+<article class="card" id="card-2932" data-id="2932" data-tag="вклады" data-bank="finuslugi">
   <div class="card-top"><span class="logo">Ф</span><span class="bank">Финуслуги</span></div>
   <h3>Вклад онлайн + сертификат</h3>
   <div class="block-label">Что вы получаете</div>
@@ -236,7 +243,7 @@
   <div class="cond"><b>Что нужно сделать:</b> Открыть первый вклад онлайн на Финуслугах и пополнить его (номинал зависит от суммы).</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2932&amp;erid=LjN8K926V&amp;sub1=keksbek-gid&amp;sub2=2932&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2932">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1912" data-id="1912" data-tag="вклады">
+<article class="card" id="card-1912" data-id="1912" data-tag="вклады" data-bank="gazprombank">
   <div class="card-top"><span class="logo">Г</span><span class="bank">Газпромбанк</span></div>
   <h3>Вклад «Новые деньги»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -245,7 +252,7 @@
   <div class="caveat"><b>Важно знать:</b> Только для новых клиентов — без продуктов банка последние 180 дней.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1912&amp;erid=2SDnjcaGMJR&amp;sub1=keksbek-gid&amp;sub2=1912&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1912">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-2828" data-id="2828" data-tag="вклады">
+<article class="card" id="card-2828" data-id="2828" data-tag="вклады" data-bank="finpodushka">
   <div class="card-top"><span class="logo">Ф</span><span class="bank">Финподушка</span></div>
   <h3>Вклад-накопительный счёт</h3>
   <div class="block-label">Что вы получаете</div>
@@ -254,7 +261,7 @@
   <div class="caveat"><b>Важно знать:</b> Обязателен промокод FINPOD2026; только для новых клиентов Финуслуг.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=2828&amp;erid=2SDnjdTm1mM&amp;sub1=keksbek-gid&amp;sub2=2828&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="2828">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1172" data-id="1172" data-tag="вклады">
+<article class="card" id="card-1172" data-id="1172" data-tag="вклады" data-bank="finuslugi">
   <div class="card-top"><span class="logo">Ф</span><span class="bank">Финуслуги</span></div>
   <h3>Вклад «Открытие счёта»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -262,7 +269,7 @@
   <div class="cond"><b>Что нужно сделать:</b> Открыть первый вклад онлайн; размер вознаграждения уточняйте при оформлении.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1172&amp;erid=LjN8K926V&amp;sub1=keksbek-gid&amp;sub2=1172&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1172">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1820" data-id="1820" data-tag="вклады">
+<article class="card" id="card-1820" data-id="1820" data-tag="вклады" data-bank="mkb">
   <div class="card-top"><span class="logo">М</span><span class="bank">МКБ</span></div>
   <h3>Вклад «Преимущество+»</h3>
   <div class="block-label">Что вы получаете</div>
@@ -271,7 +278,7 @@
   <div class="caveat"><b>Важно знать:</b> Учитывается после двухдневного «периода охлаждения»; частичное снятие и пополнение не предусмотрены.</div>
   <a class="cta" href="https://trk.ppdu.ru/click?uid=379621&amp;oid=1820&amp;erid=*&amp;sub1=keksbek-gid&amp;sub2=1820&amp;sub3=card&amp;sub4=seo&amp;sub5=index" target="_blank" rel="nofollow noopener sponsored" data-oid="1820">Оформить <span>→</span></a>
 </article>
-<article class="card" id="card-1671" data-id="1671" data-tag="вклады">
+<article class="card" id="card-1671" data-id="1671" data-tag="вклады" data-bank="gazprombank">
   <div class="card-top"><span class="logo">Г</span><span class="bank">Газпромбанк</span></div>
   <h3>Вклад «Ключевой момент»</h3>
   <div class="block-label">Что вы получаете</div>
